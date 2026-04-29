@@ -10,5 +10,5 @@ import Foundation
 struct Basket_Buddy_Item: Identifiable {
     let id = UUID()
     var name: String
-    var price: Double
+    var price: Double // stored in CAD
 }

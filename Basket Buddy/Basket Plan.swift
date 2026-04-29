@@ -9,7 +9,6 @@ import Foundation
 
 struct Basket_Plan: Identifiable {
     let id = UUID()
-
     var title: String
     var date: Date
     var items: [Basket_Buddy_Item]
